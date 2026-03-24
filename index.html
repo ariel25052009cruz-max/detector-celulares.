@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Detector PRO</title>
+
+<style>
+body{
+    background:#0f172a;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+.container{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    width:300px;
+    margin:auto;
+    margin-top:50px;
+}
+
+input{
+    width:90%;
+    padding:10px;
+    margin:5px;
+    border-radius:10px;
+    border:none;
+}
+
+button{
+    padding:10px;
+    width:100%;
+    background:#22c55e;
+    border:none;
+    border-radius:10px;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#16a34a;
+}
+
+.result{
+    margin-top:15px;
+    font-size:18px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>📱 Detector PRO</h2>
+
+<form method="POST">
+
+<input name="marca" placeholder="Marca" required>
+<input name="ram" type="number" placeholder="RAM (GB)" required>
+<input name="almacenamiento" type="number" placeholder="Almacenamiento (GB)" required>
+<input name="pantalla" type="number" step="0.1" placeholder="Pantalla (ej: 6.1)" required>
+<input name="camara" type="number" placeholder="Cámara (MP)" required>
+
+<button type="submit">🔍 Detectar</button>
+
+</form>
+
+<div class="result">{{ resultado }}</div>
+
+</div>
+
+</body>
+</html>
